@@ -1,0 +1,21 @@
+{
+  "version": 10,
+  "date": "2026-12-06",
+  "public_data_result_files": 595,
+  "python_files": 32,
+  "figures": 9,
+  "table_macro_files": 32,
+  "figure_text_pixel_font_colour_checks": 9,
+  "table_bytes_match_manuscript_release": true,
+  "annual_inputs_rebuilt": true,
+  "annual_rows": 420,
+  "annual_common_rows": 261,
+  "annual_common_provinces": 29,
+  "retained_cells_match_original": true,
+  "restricted_record_files_excluded": 3,
+  "row_panels_with_restricted_fields_omitted": 13,
+  "quick_numeric_checks": true,
+  "independent_upload_archive_check": true,
+  "model_fitting_scope": "Independent fixed-effects checks and annual input rebuilding; full Monte Carlo and all graph-bootstrap fits were not rerun.",
+  "github_published": false
+}

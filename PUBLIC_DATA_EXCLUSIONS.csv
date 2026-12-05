@@ -1,0 +1,17 @@
+file,omitted_fields,reason,provider_terms
+replication/iteration_data/EMDAT_Event_Start_Months.csv,whole file,EM-DAT record-level input; obtain from provider,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/
+replication/public_data/China_Province_Quarter_Climate_Hazards_2010_2023.csv,FLD | mapped_event_count | mapped_fractional_events | china_events_without_province_in_quarter,EM-DAT-derived fields omitted; other cells unchanged,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/
+replication/public_data/EMDAT_Province_Flood_Event_Ledger.csv,whole file,EM-DAT record-level input; obtain from provider,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/
+replication/public_data/EMDAT_Unmapped_Flood_Events.csv,whole file,EM-DAT record-level input; obtain from provider,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/
+replication/results/iteration_annual_input.csv,fraction | count | FLD | FLD_full,EM-DAT-derived fields omitted; other cells unchanged,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/
+replication/results/iteration_crop_input.csv,FLD,EM-DAT-derived fields omitted; other cells unchanged,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/
+replication/results/iteration_market_2018_overlap.csv,FLD_month | FLD_day,EM-DAT-derived fields omitted; other cells unchanged,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/
+replication/results/iteration_market_day_cells.csv,FLD,EM-DAT-derived fields omitted; other cells unchanged,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/
+replication/results/iteration_market_month_cells.csv,FLD,EM-DAT-derived fields omitted; other cells unchanged,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/
+replication/results/iteration_prediction_predictions.csv,FLD | FLD_l1,EM-DAT-derived fields omitted; other cells unchanged,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/
+replication/results/iteration_quarter_cells.csv,FLD,EM-DAT-derived fields omitted; other cells unchanged,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/
+replication/results/iteration_realized_input.csv,fraction | count | FLD | FLD_full,EM-DAT-derived fields omitted; other cells unchanged,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/
+replication/results/mechanism_input.csv,fraction | count | FLD | FLD_full,EM-DAT-derived fields omitted; other cells unchanged,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/
+replication/results/mechanism_official_insurance_cells.csv,fraction | count | FLD | FLD_full,EM-DAT-derived fields omitted; other cells unchanged,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/
+replication/results/public_lgfv_sample.csv,FLD | mapped_event_count | mapped_fractional_events | china_events_without_province_in_quarter | FLD_Full,EM-DAT-derived fields omitted; other cells unchanged,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/
+replication/results/public_npl_sample.csv,mapped_fractional_events | FLD,EM-DAT-derived fields omitted; other cells unchanged,https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/

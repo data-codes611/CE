@@ -1,0 +1,132 @@
+{
+  "version": 9,
+  "palette": [
+    "#fb6a4b",
+    "#fcbca1",
+    "#fdbb84",
+    "#9fcbe2",
+    "#bbbbdc",
+    "#9e9bc7",
+    "#4292c7",
+    "#acde8b",
+    "#015932",
+    "#cdcdcd"
+  ],
+  "font": "Times New Roman",
+  "text_colours": [
+    "#000000"
+  ],
+  "text_background": "#ffffff",
+  "figures": [
+    {
+      "file": "public_financial_series",
+      "origin": "v8 Figure 1",
+      "kind": "radial profiles and time dispersion",
+      "panels": 4,
+      "sources": [
+        "CBRC_NPL_Year_End_Benchmarks_2010_2017.csv",
+        "iteration_quarter_cells.csv",
+        "public_npl_groups.csv"
+      ],
+      "text_artists": 90
+    },
+    {
+      "file": "sim_ablation",
+      "origin": "v8 Figure 2 A\u2013B",
+      "kind": "raincloud distributions",
+      "panels": 2,
+      "sources": [
+        "monte_carlo.csv"
+      ],
+      "text_artists": 20
+    },
+    {
+      "file": "public_heatmaps",
+      "origin": "v8 Figure 3 A\u2013B",
+      "kind": "temporal directed networks",
+      "panels": 2,
+      "sources": [
+        "public_lgfv_edges.csv",
+        "iteration_graph_edges_quarter.csv",
+        "iteration_graph_edges_quarter_equal.csv",
+        "iteration_graph_edges_quarter_3months.csv"
+      ],
+      "text_artists": 59
+    },
+    {
+      "file": "archived_heatmaps",
+      "origin": "v8 Figure 4 A\u2013B",
+      "kind": "signed directed chords",
+      "panels": 2,
+      "sources": [
+        "draft_edges.csv"
+      ],
+      "text_artists": 26
+    },
+    {
+      "file": "iteration_claims",
+      "origin": "v8 Figure 7",
+      "kind": "scatter and marginal densities",
+      "panels": 2,
+      "sources": [
+        "iteration_realized_input.csv",
+        "iteration_realized_damage_effects.csv"
+      ],
+      "text_artists": 12
+    },
+    {
+      "file": "legacy_financial_cells",
+      "origin": "v7 Figure 1 A\u2013B",
+      "kind": "complete provincial observations",
+      "panels": 2,
+      "sources": [
+        "public_npl_groups.csv",
+        "iteration_quarter_cells.csv",
+        "CBRC_NPL_Year_End_Benchmarks_2010_2017.csv"
+      ],
+      "text_artists": 76
+    },
+    {
+      "file": "legacy_archived_lags",
+      "origin": "v7 Figure 4 A\u2013B",
+      "kind": "lag-disaggregated archived coefficients",
+      "panels": 2,
+      "sources": [
+        "draft_edges.csv"
+      ],
+      "text_artists": 55
+    },
+    {
+      "file": "legacy_component_intervals",
+      "origin": "v7 Figure 5 C\u2013D",
+      "kind": "component and total intervals",
+      "panels": 2,
+      "sources": [
+        "mechanism_fixed_paths.csv"
+      ],
+      "text_artists": 14
+    },
+    {
+      "file": "legacy_insurance_accounts",
+      "origin": "v7 Figure 7 A\u2013B",
+      "kind": "paid, premium and ratio intervals",
+      "panels": 2,
+      "sources": [
+        "iteration_realized_damage_effects.csv",
+        "iteration_realized_input.csv"
+      ],
+      "text_artists": 12
+    }
+  ],
+  "unchanged_evidence_files": 595,
+  "new_model_fits": 0,
+  "v8_removed": [
+    "Figure 5",
+    "Figure 6",
+    "Figure 8",
+    "Figure 2 C\u2013D",
+    "Figure 3 C",
+    "Figure 4 C"
+  ],
+  "v7_deduplication": "Retain extra cell-level, lag-specific or interval information; exclude already displayed quantities and exact counterparts of deleted panels."
+}

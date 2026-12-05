@@ -1,0 +1,10 @@
+data,attribution,source,terms,included_scope
+"Production, crop damage and insurance",National Bureau of Statistics of China; provincial statistical bureaus and insurance regulators,https://data.stats.gov.cn/ | https://www.stats.gov.cn/sj/ndsj/,Provider source terms; record URLs retained in the data,Reported numerical tables and source responses
+"Heat, rain and soil water","NOAA CPC / Physical Sciences Laboratory, Boulder, Colorado, USA",https://psl.noaa.gov/,US government data; acknowledge NOAA PSL; https://psl.noaa.gov/data/obs/download/Citation.html,Provincial aggregations; raw grids not included
+Precipitation anomalies,Climatic Research Unit (University of East Anglia) and Met Office,https://crudata.uea.ac.uk/cru/data/hrg/cru_ts_4.09/,Open Government Licence; source acknowledgement required,CRU TS v4.09 provincial aggregates
+SPEI dryness,"Spanish National Research Council, SPEIbase",https://spei.csic.es/spei_database_2_11/,Retain provider attribution and source terms,SPEIbase v2.11 provincial aggregates
+Alternative heat,"Qi Zhang, Chiyuan Miao and Jinlong Hu",https://doi.org/10.5281/zenodo.24200447,CC BY 4.0,CHM_Tmax V2.1 provincial aggregates
+LGFV bond-month observations,"Jiaxi Liu (2025), Air Quality and Corporate Bond Spreads in China: Identification and Forecasting, v1.0",https://doi.org/10.5281/zenodo.17420948,CC BY 4.0 for the released processed panels; vendor raw files not included,Derived traded-bond and provincial panels
+2018 bond-day comparison,"Guangjie Geng (2026), Collateral Policy of the Central Bank and Yield Spreads of Municipal Corporate Bonds: Evidence from China, v3",https://doi.org/10.17632/cjrzbr8v9v.3,CC BY 4.0,Derived 2018 comparison
+EM-DAT event inputs,CRED / UCLouvain,https://public.emdat.be/,Separate access required; https://doc.emdat.be/docs/additional-resources-and-tutorials/faq/,Event records and derived FLD fields excluded
+Provincial geometry,GADM 4.1,https://gadm.org/license.html,Redistribution restricted,Geometry excluded; needed only for optional raw-grid aggregation
